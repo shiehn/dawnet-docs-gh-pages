@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://signalsandsorcery.com/sitemap.xml
+
+Sitemap: https://signalsandsorcery.com/sitemap.xml
