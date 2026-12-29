@@ -1,0 +1,1 @@
+import{_ as o,r as n,o as t,c as a,a as c}from"./app--NN-PRMU.js";const r={};function s(l,_){const e=n("LabDownloadsPortal");return t(),a("div",null,[c(e)])}const m=o(r,[["render",s],["__file","index.html.vue"]]);export{m as default};
